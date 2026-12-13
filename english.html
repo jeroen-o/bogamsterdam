@@ -2,14 +2,18 @@
 <html lang="en-GB">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="description" content="BOG Amsterdam — commercial property broker for office, retail and business space in Amsterdam, Diemen, Hoofddorp and Amstelveen. Personal, no cure — no pay.">
 <link rel="alternate" hreflang="en" href="https://bogamsterdam.nl/english.html">
 <link rel="alternate" hreflang="nl" href="https://bogamsterdam.nl/">
 <link rel="alternate" hreflang="x-default" href="https://bogamsterdam.nl/">
-<title>BOG Amsterdam — Office space with passion in Amsterdam & Diemen</title>
+<title>Office space for rent in Amsterdam & Diemen | Commercial real estate agent BOG Amsterdam</title>
 <link rel="icon" type="image/png" href="logopurple.png">
-<link rel="stylesheet" href="fonts.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Plus+Jakarta+Sans:wght@300..700&display=swap">
+<meta name="theme-color" content="#2A1845">
+<meta name="format-detection" content="telephone=no">
 <style>
   :root {
     --purple: #714897;
@@ -1331,6 +1335,42 @@
     }
     .uitgelicht-features li { flex-direction: column; gap: 0; }
   }
+
+  /* ===== MOBILE FIXES (SEO/UX-update) ===== */
+  .rr-grid > *, .uitgelicht-content > *, .contact-grid > *, .intro-grid > *, .ncnp-grid > * { min-width: 0; }
+  .menu-backdrop { display: none; }
+  @media (max-width: 968px) {
+    .rr-stats { gap: 1.25rem; flex-wrap: wrap; }
+    .rr-stat .num { font-size: 1.7rem; }
+    .form-group input, .form-group select, .form-group textarea { font-size: 16px; }
+    .menu-toggle { min-width: 44px; min-height: 44px; }
+    nav.menu.open { overflow-y: auto; padding-bottom: calc(2rem + env(safe-area-inset-bottom)); }
+    nav.menu.open a { padding: 0.3rem 0; }
+    .menu-backdrop.open { display: block; position: fixed; inset: 0; background: rgba(31, 15, 56, 0.45); z-index: 99; }
+    .float-wa { bottom: calc(1.25rem + env(safe-area-inset-bottom)); right: calc(1.25rem + env(safe-area-inset-right)); }
+    .faq-item summary { padding: 1.1rem 0; font-size: 1.02rem; }
+  }
+  body.menu-open { overflow: hidden; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+    .float-wa { animation: none !important; }
+  }
+
+  /* ===== FAQ ===== */
+  .faq { background: var(--cream); }
+  .faq .container { max-width: 900px; }
+  .faq-list { margin-top: 2.5rem; border-top: 1px solid rgba(113, 72, 151, 0.2); }
+  .faq-item { border-bottom: 1px solid rgba(113, 72, 151, 0.2); }
+  .faq-item summary {
+    list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+    padding: 1.4rem 0; font-family: 'Fraunces', serif; font-size: 1.25rem; color: var(--purple-deep); line-height: 1.3;
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after { content: "+"; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.5rem; color: var(--gold-warm); flex-shrink: 0; transition: transform 0.25s ease; }
+  .faq-item[open] summary::after { transform: rotate(45deg); }
+  .faq-item p { padding: 0 0 1.4rem; color: var(--muted); max-width: 70ch; }
+  .faq-item p a { color: var(--purple); }
 </style>
 
 <!-- ============= SEO / Open Graph / Twitter / Geo ============= -->
@@ -1407,6 +1447,78 @@
   "sameAs": [
     "https://g.page/r/CVxhCb5N1kyVEBM/review"
   ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "KvK",
+    "value": "30112607"
+  },
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "telephone": "+31205602602",
+      "email": "info@bogamsterdam.nl",
+      "contactType": "customer service",
+      "areaServed": "NL",
+      "availableLanguage": [
+        "Dutch",
+        "English"
+      ]
+    }
+  ],
+  "knowsAbout": [
+    "office space for rent",
+    "retail space for rent",
+    "commercial property",
+    "showrooms",
+    "commercial real estate agent"
+  ],
+  "employee": [
+    {
+      "@type": "Person",
+      "name": "AImanda van Warmerhof",
+      "jobTitle": "AI Real Estate Consultant",
+      "image": "https://bogamsterdam.nl/amanda.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/in/amanda-van-warmerhof/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Patricia Greving",
+      "jobTitle": "Real Estate Consultant",
+      "image": "https://bogamsterdam.nl/patricia.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/in/patricia-greving-3b148355/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Mark Meijer",
+      "jobTitle": "Director Retail Real Estate",
+      "image": "https://bogamsterdam.nl/mark.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/in/mark-meijer-1b84ab/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Franklin Braam",
+      "jobTitle": "Office Manager",
+      "image": "https://bogamsterdam.nl/franklin.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/in/franklin-braam-38350014/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Jeroen Oversteegen",
+      "jobTitle": "Partner",
+      "image": "https://bogamsterdam.nl/jeroen.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/in/oversteegen/"
+      ]
+    }
+  ],
   "knowsLanguage": ["nl", "en"]
 }
 </script>
@@ -1449,6 +1561,64 @@
 }
 </script>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does BOG Amsterdam cost me as a tenant?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nothing. BOG Amsterdam works on a No Cure — No Pay basis: the landlord pays our fee. If we don't find a suitable space for you, you pay nothing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which area does BOG Amsterdam cover?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "BOG Amsterdam is a commercial real estate agent for greater Amsterdam: Amsterdam (including Zuid, Oost, Sloterdijk and Westpoort), Diemen, Amstelveen, Hoofddorp, Schiphol, Badhoevedorp, Weesp, Muiden, Duivendrecht, Landsmeer and Zwanenburg."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What types of commercial property does BOG Amsterdam handle?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Office space, retail space, commercial/business premises and showrooms. We focus exclusively on workplaces with atmosphere, comfort and character — no standard boxes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is office space available in Diemen right now?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Diemermere 1 (1112 TA Diemen), on the border of Amsterdam and Diemen, is available: finished to a high standard, with meeting rooms, a design thinking studio, a company restaurant and breakout zones. View all photos or book a viewing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I book a viewing or get in touch?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Send a WhatsApp to +31 6 59 11 52 65, call +31 20 560 26 02 or email info@bogamsterdam.nl. You will usually get a personal reply within one working day."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What makes BOG Amsterdam different from other agents?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Personal attention and our own network of entrepreneurs we know personally. That is why the best properties are often let before they even appear online. Sign up to be the first to hear when something suitable becomes available."
+      }
+    }
+  ]
+}
+</script>
+
 <script defer data-domain="bogamsterdam.nl" src="https://plausible.io/js/script.js"></script>
 </head>
 <body>
@@ -1459,7 +1629,7 @@
     <img src="logopurple.png" alt="BOG Amsterdam" class="logo-img-light">
     <img src="logowhite.png" alt="BOG Amsterdam" class="logo-img-dark">
   </a>
-  <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+  <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false" aria-controls="menu">
     <span></span><span></span><span></span>
   </button>
   <nav class="menu" id="menu">
@@ -1623,7 +1793,7 @@
         <div class="location-meta">
           <div class="item">
             <span class="k">Location</span>
-            <span class="v">Diemen — A'dam</span>
+            <span class="v">Diemermere 1-10, Diemen</span>
           </div>
           <div class="item">
             <span class="k">Type</span>
@@ -1660,6 +1830,7 @@
           Schedule a viewing
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
+        <p style="margin-top:1rem"><a href="kantoorruimte-diemermere-diemen.html" hreflang="nl" style="color:var(--purple);font-weight:600">Property details Diemermere 1-10 (Dutch) →</a></p>
       </div>
       <div class="uitgelicht-images reveal" data-delay="2">
         <a href="all-photos.html" class="img img-1" aria-label="View all photos"></a>
@@ -1735,7 +1906,7 @@
     </div>
     <div class="ref-grid">
       <div class="ref-card reveal" data-delay="1">
-        <div class="ref-image" style="background-image:url('clientdakkapellen.jpg')"></div>
+        <div class="ref-image" role="img" aria-label="Dakkapellen.nu" style="background-image:url('clientdakkapellen.jpg')"></div>
         <div class="ref-content">
           <div class="client">Dakkapellen.nu &amp; Kunststofkozijn.nu</div>
           <div class="industry">Construction &amp; Renovation</div>
@@ -1743,7 +1914,7 @@
         </div>
       </div>
       <div class="ref-card reveal" data-delay="2">
-        <div class="ref-image" style="background-image:url('clienttalenthub.jpg')"></div>
+        <div class="ref-image" role="img" aria-label="Talent Hub" style="background-image:url('clienttalenthub.jpg')"></div>
         <div class="ref-content">
           <div class="client">Talent Hub</div>
           <div class="industry">Recruitment Agency</div>
@@ -1751,7 +1922,7 @@
         </div>
       </div>
       <div class="ref-card reveal" data-delay="3">
-        <div class="ref-image is-logo" style="background-image:url('clienthypotheekgo.png')"></div>
+        <div class="ref-image is-logo" role="img" aria-label="HypotheekGo" style="background-image:url('clienthypotheekgo.png')"></div>
         <div class="ref-content">
           <div class="client">HypotheekGo</div>
           <div class="industry">Financial Services</div>
@@ -1759,7 +1930,7 @@
         </div>
       </div>
       <div class="ref-card reveal" data-delay="4">
-        <div class="ref-image is-logo" style="background-image:url('clientamericatoday.jpg')"></div>
+        <div class="ref-image is-logo" role="img" aria-label="America Today" style="background-image:url('clientamericatoday.jpg')"></div>
         <div class="ref-content">
           <div class="client">America Today</div>
           <div class="industry">Retailer</div>
@@ -1779,35 +1950,53 @@
     </div>
     <div class="team-grid">
       <div class="team-card reveal" data-delay="1">
-        <div class="team-photo" style="background-image:url('amanda.jpg')"></div>
+        <div class="team-photo" role="img" aria-label="AImanda van Warmerhof — AI Real Estate Consultant, BOG Amsterdam" style="background-image:url('amanda.jpg')"></div>
         <h4>AImanda van Warmerhof</h4>
         <div class="role">AI Real Estate Consultant</div>
         <a href="https://www.linkedin.com/in/amanda-van-warmerhof/" target="_blank" rel="noopener" class="li">LinkedIn ↗</a>
       </div>
       <div class="team-card reveal" data-delay="2">
-        <div class="team-photo" style="background-image:url('patricia.jpg')"></div>
+        <div class="team-photo" role="img" aria-label="Patricia Greving — Real Estate Consultant, BOG Amsterdam" style="background-image:url('patricia.jpg')"></div>
         <h4>Patricia Greving</h4>
         <div class="role">Real Estate Consultant</div>
         <a href="https://www.linkedin.com/in/patricia-greving-3b148355/" target="_blank" rel="noopener" class="li">LinkedIn ↗</a>
       </div>
       <div class="team-card reveal" data-delay="3">
-        <div class="team-photo" style="background-image:url('mark.jpg')"></div>
+        <div class="team-photo" role="img" aria-label="Mark Meijer — Director Retail Real Estate, BOG Amsterdam" style="background-image:url('mark.jpg')"></div>
         <h4>Mark Meijer</h4>
         <div class="role">Director Retail Real Estate</div>
         <a href="https://www.linkedin.com/in/mark-meijer-1b84ab/" target="_blank" rel="noopener" class="li">LinkedIn ↗</a>
       </div>
       <div class="team-card reveal" data-delay="4">
-        <div class="team-photo" style="background-image:url('franklin.jpg')"></div>
+        <div class="team-photo" role="img" aria-label="Franklin Braam — Office Manager, BOG Amsterdam" style="background-image:url('franklin.jpg')"></div>
         <h4>Franklin Braam</h4>
         <div class="role">Office Manager</div>
         <a href="https://www.linkedin.com/in/franklin-braam-38350014/" target="_blank" rel="noopener" class="li">LinkedIn ↗</a>
       </div>
       <div class="team-card reveal" data-delay="4">
-        <div class="team-photo" style="background-image:url('jeroen.jpg')"></div>
+        <div class="team-photo" role="img" aria-label="Jeroen Oversteegen — Partner, BOG Amsterdam" style="background-image:url('jeroen.jpg')"></div>
         <h4>Jeroen Oversteegen</h4>
         <div class="role">Partner</div>
         <a href="https://www.linkedin.com/in/oversteegen/" target="_blank" rel="noopener" class="li">LinkedIn ↗</a>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== FAQ ====== -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Frequently asked questions</span>
+      <h2 style="color:var(--purple-deep)">Answers to your <em>questions</em>.</h2>
+    </div>
+    <div class="faq-list reveal" data-delay="1">
+      <details class="faq-item"><summary>What does BOG Amsterdam cost me as a tenant?</summary><p>Nothing. BOG Amsterdam works on a No Cure — No Pay basis: the landlord pays our fee. If we don't find a suitable space for you, you pay nothing.</p></details>
+      <details class="faq-item"><summary>Which area does BOG Amsterdam cover?</summary><p>BOG Amsterdam is a commercial real estate agent for greater Amsterdam: Amsterdam (including Zuid, Oost, Sloterdijk and Westpoort), Diemen, Amstelveen, Hoofddorp, Schiphol, Badhoevedorp, Weesp, Muiden, Duivendrecht, Landsmeer and Zwanenburg.</p></details>
+      <details class="faq-item"><summary>What types of commercial property does BOG Amsterdam handle?</summary><p>Office space, retail space, commercial/business premises and showrooms. We focus exclusively on workplaces with atmosphere, comfort and character — no standard boxes.</p></details>
+      <details class="faq-item"><summary>Is office space available in Diemen right now?</summary><p>Yes. Diemermere 1 (1112 TA Diemen), on the border of Amsterdam and Diemen, is available: finished to a high standard, with meeting rooms, a design thinking studio, a company restaurant and breakout zones. <a href="all-photos.html">View all photos</a> or book a viewing.</p></details>
+      <details class="faq-item"><summary>How do I book a viewing or get in touch?</summary><p>Send a WhatsApp to +31 6 59 11 52 65, call +31 20 560 26 02 or email info@bogamsterdam.nl. You will usually get a personal reply within one working day.</p></details>
+      <details class="faq-item"><summary>What makes BOG Amsterdam different from other agents?</summary><p>Personal attention and our own network of entrepreneurs we know personally. That is why the best properties are often let before they even appear online. Sign up to be the first to hear when something suitable becomes available.</p></details>
     </div>
   </div>
 </section>
@@ -1952,6 +2141,7 @@
       <a href="#aanpak">Approach</a>
       <a href="#uitgelicht">Spotlight</a>
       <a href="#team">Team</a>
+      <a href="#faq">FAQ</a>
       <a href="index.html">Nederlands ↗</a>
       <a href="https://g.page/r/CVxhCb5N1kyVEBM/review" target="_blank" rel="noopener">Write a review ↗</a>
     </div>
@@ -1980,8 +2170,19 @@
   // Mobile menu
   const toggle = document.getElementById('menuToggle');
   const menu = document.getElementById('menu');
-  toggle.addEventListener('click', () => menu.classList.toggle('open'));
-  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+  const backdrop = document.createElement('div');
+  backdrop.className = 'menu-backdrop';
+  document.body.appendChild(backdrop);
+  function setMenu(open) {
+    menu.classList.toggle('open', open);
+    backdrop.classList.toggle('open', open);
+    document.body.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  toggle.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+  backdrop.addEventListener('click', () => setMenu(false));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
 
   // Reveal on scroll
   const observer = new IntersectionObserver((entries) => {

@@ -2,14 +2,18 @@
 <html lang="nl-NL">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="description" content="Bekijk alle 22 foto's van Diemermere 1 in Diemen — werkplekken, vergaderzalen, design thinking studio, bedrijfsrestaurant en meer. Bezichtiging plannen via BOG Amsterdam.">
 <link rel="alternate" hreflang="nl" href="https://bogamsterdam.nl/alle-fotos.html">
 <link rel="alternate" hreflang="en" href="https://bogamsterdam.nl/all-photos.html">
 <link rel="alternate" hreflang="x-default" href="https://bogamsterdam.nl/">
 <title>Alle foto's — Diemermere 1 · Kantoorruimte Diemen | BOG Amsterdam</title>
 <link rel="icon" type="image/png" href="logopurple.png">
-<link rel="stylesheet" href="fonts.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Plus+Jakarta+Sans:wght@300..700&display=swap">
+<meta name="theme-color" content="#2A1845">
+<meta name="format-detection" content="telephone=no">
 <style>
   :root {
     --purple: #714897;
@@ -446,6 +450,42 @@
   /* Reveal */
   .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.7s ease, transform 0.7s ease; }
   .reveal.in { opacity: 1; transform: translateY(0); }
+
+  /* ===== MOBILE FIXES (SEO/UX-update) ===== */
+  .rr-grid > *, .uitgelicht-content > *, .contact-grid > *, .intro-grid > *, .ncnp-grid > * { min-width: 0; }
+  .menu-backdrop { display: none; }
+  @media (max-width: 968px) {
+    .rr-stats { gap: 1.25rem; flex-wrap: wrap; }
+    .rr-stat .num { font-size: 1.7rem; }
+    .form-group input, .form-group select, .form-group textarea { font-size: 16px; }
+    .menu-toggle { min-width: 44px; min-height: 44px; }
+    nav.menu.open { overflow-y: auto; padding-bottom: calc(2rem + env(safe-area-inset-bottom)); }
+    nav.menu.open a { padding: 0.3rem 0; }
+    .menu-backdrop.open { display: block; position: fixed; inset: 0; background: rgba(31, 15, 56, 0.45); z-index: 99; }
+    .float-wa { bottom: calc(1.25rem + env(safe-area-inset-bottom)); right: calc(1.25rem + env(safe-area-inset-right)); }
+    .faq-item summary { padding: 1.1rem 0; font-size: 1.02rem; }
+  }
+  body.menu-open { overflow: hidden; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+    .float-wa { animation: none !important; }
+  }
+
+  /* ===== FAQ ===== */
+  .faq { background: var(--cream); }
+  .faq .container { max-width: 900px; }
+  .faq-list { margin-top: 2.5rem; border-top: 1px solid rgba(113, 72, 151, 0.2); }
+  .faq-item { border-bottom: 1px solid rgba(113, 72, 151, 0.2); }
+  .faq-item summary {
+    list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+    padding: 1.4rem 0; font-family: 'Fraunces', serif; font-size: 1.25rem; color: var(--purple-deep); line-height: 1.3;
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after { content: "+"; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.5rem; color: var(--gold-warm); flex-shrink: 0; transition: transform 0.25s ease; }
+  .faq-item[open] summary::after { transform: rotate(45deg); }
+  .faq-item p { padding: 0 0 1.4rem; color: var(--muted); max-width: 70ch; }
+  .faq-item p a { color: var(--purple); }
 </style>
 
 <!-- ============= SEO / Open Graph / Twitter / Geo ============= -->
@@ -785,6 +825,7 @@
       <h5>Navigeer</h5>
       <a href="index.html">Homepage</a>
       <a href="index.html#uitgelicht">Uitgelicht</a>
+      <a href="kantoorruimte-diemermere-diemen.html">Kantoorruimte Diemermere 1-10</a>
       <a href="index.html#contact">Contact</a>
       <a href="all-photos.html">English ↗</a>
     </div>
