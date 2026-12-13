@@ -638,6 +638,14 @@
   .share-bar .sb-mail { background: #5b2e8c; } .share-bar .sb-copy { background: #2b1a47; }
   @media (max-width: 540px) { .share-bar .share-btns { display: grid; grid-template-columns: 1fr 1fr; width: 100%; } .share-bar .sb { justify-content: center; } .share-bar .sb-copy { grid-column: 1 / -1; } }
 </style>
+<style id="mobile-fix">
+  .location-meta { flex-wrap: wrap; row-gap: 0.8rem; }
+  @media (max-width: 900px) {
+    footer a:not(.sb), .contact-meta a { display: inline-block; padding: 0.5rem 0; }
+    a[href*="linkedin.com/in/"] { display: inline-block; padding: 0.6rem 0; }
+    .location-meta .item .k, .form-group label span.opt { font-size: 0.75rem; }
+  }
+</style>
 </head>
 <body>
 
@@ -941,7 +949,7 @@
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg>
   </button>
   <div class="lightbox-counter" id="lbCounter">1 / 22</div>
-  <img id="lbImg" src="" alt="">
+  <img id="lbImg" alt="">
   <div class="lightbox-caption" id="lbCaption"></div>
 </div>
 
