@@ -548,6 +548,12 @@
   .facts dt { color: var(--muted); }
   .facts dd { font-weight: 600; color: var(--charcoal); }
   .facts dd a, .lp-sec p a { color: var(--purple); }
+  .rv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+  .rv { margin: 0; background: #fff; border-top: 3px solid var(--purple); border-radius: 10px; padding: 1.3rem 1.4rem; display: flex; flex-direction: column; gap: 1rem; }
+  .rv blockquote { margin: 0; font-family: 'Fraunces', serif; font-style: italic; font-size: 1rem; line-height: 1.6; color: var(--ink, #2a2535); }
+  .rv figcaption { margin-top: auto; display: flex; flex-direction: column; gap: 0.15rem; }
+  .rv figcaption strong { color: var(--purple-deep); }
+  .rv figcaption span { font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-warm); font-weight: 700; }
   .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin: 1.5rem 0 1rem; }
   .why { background: #fff; border: 1px solid rgba(0,0,0,0.08); border-left: 4px solid #52AE32; border-radius: 10px; padding: 1.1rem 1.2rem; }
   .why h3 { font-size: 1.05rem; margin: 0 0 0.4rem; }
@@ -927,7 +933,8 @@
 <style id="mobile-fix">
   .location-meta { flex-wrap: wrap; row-gap: 0.8rem; }
   @media (max-width: 900px) {
-    footer a:not(.sb), .contact-meta a { display: inline-block; padding: 0.5rem 0; }
+    footer:not(.foot) a:not(.sb), .contact-meta a { display: inline-block; padding: 0.5rem 0; }
+    .foot a:not(.sb) { padding: 0.45rem 0; margin-bottom: 0; }
     a[href*="linkedin.com/in/"] { display: inline-block; padding: 0.6rem 0; }
     .location-meta .item .k, .form-group label span.opt { font-size: 0.75rem; }
   }
@@ -1031,6 +1038,20 @@
   </div>
 </section>
 
+<section class="lp-sec alt" id="reviews">
+  <div class="container">
+    <span class="eyebrow">Opdrachtgevers</span>
+    <h2>Wat onze <em>opdrachtgevers</em> zeggen.</h2>
+    <div class="rv-grid">
+      <figure class="rv"><blockquote>“Wij weten zelf wat het is om service te leveren aan onze klanten — maar het team van BOG Amsterdam heeft ons overtroffen. We hebben zelfs kippen in de gezamenlijke binnentuin, en toch centraal gelegen in Amsterdam – Diemen.”</blockquote><figcaption><strong>HypotheekGo</strong><span>Financiële diensten</span></figcaption></figure>
+      <figure class="rv"><blockquote>“BOG Amsterdam is onze vaste partner voor het vinden en beheer van winkels in de groot regio Amsterdam. Het team van AImanda heeft ons zelfs een geweldig hoofdkantoor opgeleverd met ongekende faciliteiten.”</blockquote><figcaption><strong>America Today</strong><span>Retailer</span></figcaption></figure>
+      <figure class="rv"><blockquote>“Voor ons bijzondere uitzendbureau heeft BOG Amsterdam een fijn kantoor gevonden midden in het centrum van de Rivierenbuurt. We genieten er elke dag, en onze opdrachtgevers willen meer dan eens hun kantoor ruilen voor de onze.”</blockquote><figcaption><strong>Talent Hub</strong><span>Uitzendbureau</span></figcaption></figure>
+      <figure class="rv"><blockquote>“We waren eerst op zoek naar een locatie in Amsterdam, maar AImanda en haar collega's hebben een geweldige locatie van 24.000 m² voor ons gevonden in Heerhugowaard. Deze plek is echt onze stek geworden.”</blockquote><figcaption><strong>Dakkapellen.nu &amp; Kunststofkozijn.nu</strong><span>Bouw &amp; verbouw</span></figcaption></figure>
+    </div>
+    <p style="margin-top:1.5rem"><a href="/index.html#reviews" class="lp-btn purple">Bekijk de reviews →</a></p>
+  </div>
+</section>
+
 <section class="lp-sec" id="duurzaam">
   <div class="container">
     <span class="eyebrow">Duurzaamheid</span>
@@ -1043,6 +1064,7 @@
       <div class="why"><h3>Comfortabel werken</h3><p>Goede isolatie en moderne klimaatbeheersing zorgen doorgaans voor een prettiger en gezonder binnenklimaat voor je team.</p></div>
     </div>
     <p class="lp-small">Werkelijke energiekosten hangen af van je eigen gebruik. Aan deze informatie kunnen geen rechten worden ontleend.</p>
+    <p><a href="/kennisbank/kantoorruimte-huren-diemen-weesp/" style="color:var(--purple);font-weight:600">Lees ook: kantoorruimte huren in Diemen en Weesp — waar let je op? →</a></p>
   </div>
 </section>
 
@@ -1195,6 +1217,8 @@
       <a href="/alle-fotos.html">Alle foto's</a>
       <a href="/index.html#faq">Veelgestelde vragen</a>
       <a href="/index.html#contact">Contact</a>
+      <a href="/kennisbank/kantoorruimte-huren-diemen-weesp/">Kennisbank</a>
+      <a href="/diemermere-1/materialen/">Materialen</a>
     </div>
   </div>
   <div class="foot-bottom">

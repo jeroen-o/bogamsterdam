@@ -1654,7 +1654,8 @@
 <style id="mobile-fix">
   .location-meta { flex-wrap: wrap; row-gap: 0.8rem; }
   @media (max-width: 900px) {
-    footer a:not(.sb), .contact-meta a { display: inline-block; padding: 0.5rem 0; }
+    footer:not(.foot) a:not(.sb), .contact-meta a { display: inline-block; padding: 0.5rem 0; }
+    .foot a:not(.sb) { padding: 0.45rem 0; margin-bottom: 0; }
     a[href*="linkedin.com/in/"] { display: inline-block; padding: 0.6rem 0; }
     .location-meta .item .k, .form-group label span.opt { font-size: 0.75rem; }
   }
@@ -1939,7 +1940,7 @@
 </section>
 
 <!-- ====== TESTIMONIALS ====== -->
-<section class="referenties">
+<section class="referenties" id="reviews">
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">Clients</span>
@@ -2186,6 +2187,7 @@
       <a href="#uitgelicht">Spotlight</a>
       <a href="#team">Team</a>
       <a href="#faq">FAQ</a>
+      <a href="/diemermere-1/materialen/">Materials</a>
       <a href="index.html">Nederlands ↗</a>
       <a href="https://g.page/r/CVxhCb5N1kyVEBM/review" target="_blank" rel="noopener">Write a review ↗</a>
     </div>

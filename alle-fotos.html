@@ -641,7 +641,8 @@
 <style id="mobile-fix">
   .location-meta { flex-wrap: wrap; row-gap: 0.8rem; }
   @media (max-width: 900px) {
-    footer a:not(.sb), .contact-meta a { display: inline-block; padding: 0.5rem 0; }
+    footer:not(.foot) a:not(.sb), .contact-meta a { display: inline-block; padding: 0.5rem 0; }
+    .foot a:not(.sb) { padding: 0.45rem 0; margin-bottom: 0; }
     a[href*="linkedin.com/in/"] { display: inline-block; padding: 0.6rem 0; }
     .location-meta .item .k, .form-group label span.opt { font-size: 0.75rem; }
   }
