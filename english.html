@@ -1371,6 +1371,15 @@
   .faq-item[open] summary::after { transform: rotate(45deg); }
   .faq-item p { padding: 0 0 1.4rem; color: var(--muted); max-width: 70ch; }
   .faq-item p a { color: var(--purple); }
+
+  /* ===== IMPRESSIE-LABEL (AI-visualisaties) ===== */
+  .impressie { position: relative; }
+  .impressie::before {
+    content: "✦ Impression"; position: absolute; top: 0.5rem; right: 0.5rem; z-index: 3; pointer-events: none;
+    background: rgba(31, 15, 56, 0.78); color: #FAF6EE; font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.66rem; font-weight: 600; letter-spacing: 0.06em; padding: 0.28rem 0.55rem; border-radius: 999px;
+  }
+  .impressie-note { font-size: 0.82rem; color: var(--muted, #6E6878); margin-top: 0.6rem; }
 </style>
 
 <!-- ============= SEO / Open Graph / Twitter / Geo ============= -->
@@ -1538,11 +1547,10 @@
   "@context": "https://schema.org",
   "@type": "Place",
   "name": "Diemermere 1 — Office space Diemen",
-  "description": "Modest exterior, phenomenal interior. Office space with meeting rooms, design thinking studio, company restaurant and breakout zones on the edge of Amsterdam and Diemen.",
+  "description": "Modest exterior, phenomenal interior. Office space with meeting rooms, company restaurant, bar, gym and city garden on the edge of Amsterdam and Diemen.",
   "image": [
     "https://bogamsterdam.nl/WhatsApp_Image_20260331_at_19_32_07_1.jpeg",
-    "https://bogamsterdam.nl/WhatsApp_Image_20260331_at_19_32_06.jpeg",
-    "https://bogamsterdam.nl/WhatsApp_Image_20260331_at_19_32_08_4.jpeg"
+    "https://bogamsterdam.nl/WhatsApp_Image_20260331_at_19_32_06.jpeg"
   ],
   "address": {
     "@type": "PostalAddress",
@@ -1596,7 +1604,7 @@
       "name": "Is office space available in Diemen right now?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Diemermere 1 (1112 TA Diemen), on the border of Amsterdam and Diemen, is available: 2,023 m² of office space, from 50 m², at € 125.00 per m² per year excl. VAT. Finished to a high standard, with meeting rooms, a design thinking studio, a company restaurant and breakout zones. View all photos or book a viewing."
+        "text": "Yes. Diemermere 1 (1112 TA Diemen), on the border of Amsterdam and Diemen, is available: 2,023 m² of office space, from 50 m², at € 125.00 per m² per year excl. VAT. Finished to a high standard, with meeting rooms, a company restaurant, bar, gym and a lovely city garden. View all photos or book a viewing."
       }
     },
     {
@@ -1830,16 +1838,16 @@
           Schedule a viewing
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
-        <p style="margin-top:1rem"><a href="kantoorruimte-diemermere-diemen.html" hreflang="nl" style="color:var(--purple);font-weight:600">Property details Diemermere 1-10 (Dutch) →</a></p>
+        <p style="margin-top:1rem"><a href="/diemermere-1/" hreflang="nl" style="color:var(--purple);font-weight:600">Property details Diemermere 1-10 (Dutch) →</a></p>
       </div>
       <div class="uitgelicht-images reveal" data-delay="2">
         <a href="all-photos.html" class="img img-1" aria-label="View all photos"></a>
         <a href="all-photos.html" class="img img-2" aria-label="View all photos"></a>
         <a href="all-photos.html" class="img img-3" aria-label="View all photos"></a>
-        <a href="all-photos.html" class="img img-4" aria-label="View all photos"></a>
-        <a href="all-photos.html" class="img img-5" aria-label="View all photos"></a>
-        <a href="all-photos.html" class="img img-6" aria-label="View all photos"></a>
-        <a href="all-photos.html" class="img img-7" aria-label="View all photos"></a>
+        <a href="all-photos.html" class="img img-4 impressie" aria-label="View all photos"></a>
+        <a href="all-photos.html" class="img img-5 impressie" aria-label="View all photos"></a>
+        <a href="all-photos.html" class="img img-6 impressie" aria-label="View all photos"></a>
+        <a href="all-photos.html" class="img img-7 impressie" aria-label="View all photos"></a>
       </div>
     </div>
 
@@ -1847,17 +1855,18 @@
     <div class="gallery-strip reveal">
       <div class="gallery-strip-head">
         <h3>Atmosphere & spaces — a <em>quick preview</em>.</h3>
+        <p class="impressie-note">✦ Impression = AI visualisation of how the space could be furnished, not a photo of the current situation.</p>
         <a href="all-photos.html" class="gallery-cta">
           View all 22 photos
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
       </div>
       <div class="gallery-strip-grid">
-        <a href="all-photos.html" class="gs-img" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_3.jpeg')" aria-label="Office"></a>
-        <a href="all-photos.html" class="gs-img" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_4.jpeg')" aria-label="Project room"></a>
-        <a href="all-photos.html" class="gs-img" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_10.jpeg')" aria-label="HR Interview"></a>
-        <a href="all-photos.html" class="gs-img" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_13.jpeg')" aria-label="Tech start-up"></a>
-        <a href="all-photos.html" class="gs-img" style="background-image:url('WhatsApp_Image_20260331_at_19_32_08_3.jpeg')" aria-label="Executive office"></a>
+        <a href="all-photos.html" class="gs-img impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_3.jpeg')" aria-label="Office"></a>
+        <a href="all-photos.html" class="gs-img impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_4.jpeg')" aria-label="Project room"></a>
+        <a href="all-photos.html" class="gs-img impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_10.jpeg')" aria-label="HR Interview"></a>
+        <a href="all-photos.html" class="gs-img impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_13.jpeg')" aria-label="Tech start-up"></a>
+        <a href="all-photos.html" class="gs-img impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_08_3.jpeg')" aria-label="Executive office"></a>
         <a href="all-photos.html" class="gs-img gs-more" aria-label="View all photos">more photos</a>
       </div>
     </div>
@@ -1994,7 +2003,7 @@
       <details class="faq-item"><summary>What does BOG Amsterdam cost me as a tenant?</summary><p>Nothing. BOG Amsterdam works on a No Cure — No Pay basis: the landlord pays our fee. If we don't find a suitable space for you, you pay nothing.</p></details>
       <details class="faq-item"><summary>Which area does BOG Amsterdam cover?</summary><p>BOG Amsterdam is a commercial real estate agent for greater Amsterdam: Amsterdam (including Zuid, Oost, Sloterdijk and Westpoort), Diemen, Amstelveen, Hoofddorp, Schiphol, Badhoevedorp, Weesp, Muiden, Duivendrecht, Landsmeer and Zwanenburg.</p></details>
       <details class="faq-item"><summary>What types of commercial property does BOG Amsterdam handle?</summary><p>Office space, retail space, commercial/business premises and showrooms. We focus exclusively on workplaces with atmosphere, comfort and character — no standard boxes.</p></details>
-      <details class="faq-item"><summary>Is office space available in Diemen right now?</summary><p>Yes. Diemermere 1 (1112 TA Diemen), on the border of Amsterdam and Diemen, is available: 2,023 m² of office space, from 50 m², at € 125.00 per m² per year excl. VAT. Finished to a high standard, with meeting rooms, a design thinking studio, a company restaurant and breakout zones. <a href="all-photos.html">View all photos</a> or book a viewing.</p></details>
+      <details class="faq-item"><summary>Is office space available in Diemen right now?</summary><p>Yes. Diemermere 1 (1112 TA Diemen), on the border of Amsterdam and Diemen, is available: 2,023 m² of office space, from 50 m², at € 125.00 per m² per year excl. VAT. Finished to a high standard, with meeting rooms, a company restaurant, bar, gym and a lovely city garden. <a href="all-photos.html">View all photos</a> or book a viewing.</p></details>
       <details class="faq-item"><summary>How do I book a viewing or get in touch?</summary><p>Send a WhatsApp to +31 6 59 11 52 65, call +31 20 560 26 02 or email info@bogamsterdam.nl. You will usually get a personal reply within one working day.</p></details>
       <details class="faq-item"><summary>What makes BOG Amsterdam different from other agents?</summary><p>Personal attention and our own network of entrepreneurs we know personally. That is why the best properties are often let before they even appear online. Sign up to be the first to hear when something suitable becomes available.</p></details>
     </div>

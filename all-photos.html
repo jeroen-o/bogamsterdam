@@ -486,6 +486,15 @@
   .faq-item[open] summary::after { transform: rotate(45deg); }
   .faq-item p { padding: 0 0 1.4rem; color: var(--muted); max-width: 70ch; }
   .faq-item p a { color: var(--purple); }
+
+  /* ===== IMPRESSIE-LABEL (AI-visualisaties) ===== */
+  .impressie { position: relative; }
+  .impressie::before {
+    content: "✦ Impression"; position: absolute; top: 0.5rem; right: 0.5rem; z-index: 3; pointer-events: none;
+    background: rgba(31, 15, 56, 0.78); color: #FAF6EE; font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.66rem; font-weight: 600; letter-spacing: 0.06em; padding: 0.28rem 0.55rem; border-radius: 999px;
+  }
+  .impressie-note { font-size: 0.82rem; color: var(--muted, #6E6878); margin-top: 0.6rem; }
 </style>
 
 <!-- ============= SEO / Open Graph / Twitter / Geo ============= -->
@@ -636,6 +645,7 @@
     <span class="eyebrow">Atmosphere & spaces</span>
     <h1>A tour through<br><em>Diemermere 1</em>.</h1>
     <p class="lede">Modest on the outside, phenomenal on the inside. Take a look through every space — from offices and meeting rooms to the company restaurant and breakout zones.</p>
+    <p class="impressie-note" style="color:inherit;opacity:0.75">Photos marked ✦ Impression are AI visualisations of how the spaces could be furnished; the other photos show the current situation.</p>
     <div class="meta">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
       Diemermere 1 · 1112 TA Diemen — Amsterdam
@@ -671,23 +681,23 @@
       <span class="count">7 photos</span>
     </div>
     <div class="photo-grid">
-      <div class="photo span-8 reveal" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_5.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_5.jpeg" data-caption="Bright office with a view of the greenery">
+      <div class="photo span-8 reveal impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_5.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_5.jpeg" data-caption="Bright office with a view of the greenery (impression — how it could look)">
         <div class="caption">Office</div>
         <div class="zoom-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
       </div>
-      <div class="photo span-4 reveal" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_6.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_6.jpeg" data-caption="Converse Workspace — modern office">
+      <div class="photo span-4 reveal impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_6.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_6.jpeg" data-caption="Converse Workspace — modern office (impression — how it could look)">
         <div class="caption">Converse Workspace</div>
         <div class="zoom-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
       </div>
-      <div class="photo span-4 reveal" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_7.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_7.jpeg" data-caption="Focus room — quiet space to concentrate">
+      <div class="photo span-4 reveal impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_7.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_7.jpeg" data-caption="Focus room — quiet space to concentrate (impression — how it could look)">
         <div class="caption">Focus room</div>
         <div class="zoom-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
       </div>
-      <div class="photo span-4 reveal" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_3.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_3.jpeg" data-caption="Office with wooden meeting table">
+      <div class="photo span-4 reveal impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_3.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_3.jpeg" data-caption="Office with wooden meeting table (impression — how it could look)">
         <div class="caption">Office</div>
         <div class="zoom-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
       </div>
-      <div class="photo span-4 reveal" style="background-image:url('WhatsApp_Image_20260331_at_19_32_08_3.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_08_3.jpeg" data-caption="Executive office — Gold &amp; Marble Suite">
+      <div class="photo span-4 reveal impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_08_3.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_08_3.jpeg" data-caption="Executive office — Gold &amp; Marble Suite (impression — how it could look)">
         <div class="caption">Executive office</div>
         <div class="zoom-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
       </div>
@@ -711,31 +721,31 @@
       <span class="count">7 photos</span>
     </div>
     <div class="photo-grid">
-      <div class="photo span-6 reveal" style="background-image:url('WhatsApp_Image_20260331_at_19_32_08_4.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_08_4.jpeg" data-caption="Boardroom A — Natural Leadership, with live-edge table">
+      <div class="photo span-6 reveal impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_08_4.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_08_4.jpeg" data-caption="Boardroom A — Natural Leadership, with live-edge table (impression — how it could look)">
         <div class="caption">Boardroom A</div>
         <div class="zoom-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
       </div>
-      <div class="photo span-6 reveal" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_8.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_8.jpeg" data-caption="Design Thinking Studio — innovation and collaboration">
+      <div class="photo span-6 reveal impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_8.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_8.jpeg" data-caption="Design Thinking Studio — innovation and collaboration (impression — how it could look)">
         <div class="caption">Design Thinking Studio</div>
         <div class="zoom-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
       </div>
-      <div class="photo span-4 reveal" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_4.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_4.jpeg" data-caption="Project room with whiteboard — for brainstorming">
+      <div class="photo span-4 reveal impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_4.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_4.jpeg" data-caption="Project room with whiteboard — for brainstorming (impression — how it could look)">
         <div class="caption">Project room</div>
         <div class="zoom-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
       </div>
-      <div class="photo span-4 reveal" style="background-image:url('WhatsApp_Image_20260331_at_19_32_08.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_08.jpeg" data-caption="Creative Ideation Studio — for brainstorming and mind mapping">
+      <div class="photo span-4 reveal impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_08.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_08.jpeg" data-caption="Creative Ideation Studio — for brainstorming and mind mapping (impression — how it could look)">
         <div class="caption">Creative Ideation Studio</div>
         <div class="zoom-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
       </div>
-      <div class="photo span-4 reveal" style="background-image:url('WhatsApp_Image_20260331_at_19_32_08_1.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_08_1.jpeg" data-caption="Collaboration Library — working among the books">
+      <div class="photo span-4 reveal impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_08_1.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_08_1.jpeg" data-caption="Collaboration Library — working among the books (impression — how it could look)">
         <div class="caption">Collaboration Library</div>
         <div class="zoom-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
       </div>
-      <div class="photo span-6 reveal" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_13.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_13.jpeg" data-caption="Tech start-up Huddle Zone — informal meetings">
+      <div class="photo span-6 reveal impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_13.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_13.jpeg" data-caption="Tech start-up Huddle Zone — informal meetings (impression — how it could look)">
         <div class="caption">Tech-start-up Huddle Zone</div>
         <div class="zoom-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
       </div>
-      <div class="photo span-6 reveal" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_10.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_10.jpeg" data-caption="HR Interview &amp; Privacy Room — discreet and professional">
+      <div class="photo span-6 reveal impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_10.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_10.jpeg" data-caption="HR Interview &amp; Privacy Room — discreet and professional (impression — how it could look)">
         <div class="caption">HR Interview &amp; Privacy</div>
         <div class="zoom-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
       </div>
@@ -751,15 +761,15 @@
       <span class="count">3 photos</span>
     </div>
     <div class="photo-grid">
-      <div class="photo reveal" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_11.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_11.jpeg" data-caption="IT Server Room — on-site infrastructure">
+      <div class="photo reveal impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_11.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_11.jpeg" data-caption="IT Server Room — on-site infrastructure (impression — how it could look)">
         <div class="caption">IT Server Room</div>
         <div class="zoom-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
       </div>
-      <div class="photo reveal" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_12.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_12.jpeg" data-caption="Project Monitoring &amp; Data Centre — real-time overview">
+      <div class="photo reveal impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_12.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_12.jpeg" data-caption="Project Monitoring &amp; Data Centre — real-time overview (impression — how it could look)">
         <div class="caption">Project Monitoring</div>
         <div class="zoom-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
       </div>
-      <div class="photo reveal" style="background-image:url('WhatsApp_Image_20260331_at_19_32_08_2.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_08_2.jpeg" data-caption="Archive &amp; Mail Processing — everything in order">
+      <div class="photo reveal impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_08_2.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_08_2.jpeg" data-caption="Archive &amp; Mail Processing — everything in order (impression — how it could look)">
         <div class="caption">Archive &amp; Mail</div>
         <div class="zoom-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
       </div>
@@ -783,7 +793,7 @@
         <div class="caption">Breakout zone</div>
         <div class="zoom-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
       </div>
-      <div class="photo span-12 reveal" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_9.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_9.jpeg" data-caption="Breakout Zone &amp; Café — pause and recharge">
+      <div class="photo span-12 reveal impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_9.jpeg')" data-img="WhatsApp_Image_20260331_at_19_32_07_9.jpeg" data-caption="Breakout Zone &amp; Café — pause and recharge (impression — how it could look)">
         <div class="caption">Breakout &amp; Café</div>
         <div class="zoom-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
       </div>

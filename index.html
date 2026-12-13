@@ -1774,6 +1774,15 @@
   .faq-item[open] summary::after { transform: rotate(45deg); }
   .faq-item p { padding: 0 0 1.4rem; color: var(--muted); max-width: 70ch; }
   .faq-item p a { color: var(--purple); }
+
+  /* ===== IMPRESSIE-LABEL (AI-visualisaties) ===== */
+  .impressie { position: relative; }
+  .impressie::before {
+    content: "✦ Impressie"; position: absolute; top: 0.5rem; right: 0.5rem; z-index: 3; pointer-events: none;
+    background: rgba(31, 15, 56, 0.78); color: #FAF6EE; font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.66rem; font-weight: 600; letter-spacing: 0.06em; padding: 0.28rem 0.55rem; border-radius: 999px;
+  }
+  .impressie-note { font-size: 0.82rem; color: var(--muted, #6E6878); margin-top: 0.6rem; }
 </style>
 
 <!-- ============= SEO / Open Graph / Twitter / Geo ============= -->
@@ -1942,11 +1951,10 @@
   "@context": "https://schema.org",
   "@type": "Place",
   "name": "Diemermere 1 — Kantoorruimte Diemen",
-  "description": "Bescheiden buitenkant, fenomenaal interieur. Kantoorruimte met vergaderzalen, design thinking studio, bedrijfsrestaurant en breakout zones op de grens van Amsterdam en Diemen.",
+  "description": "Bescheiden buitenkant, fenomenaal interieur. Kantoorruimte met vergaderruimtes, bedrijfsrestaurant, bar, gym en stadstuin op de grens van Amsterdam en Diemen.",
   "image": [
     "https://bogamsterdam.nl/WhatsApp_Image_20260331_at_19_32_07_1.jpeg",
-    "https://bogamsterdam.nl/WhatsApp_Image_20260331_at_19_32_06.jpeg",
-    "https://bogamsterdam.nl/WhatsApp_Image_20260331_at_19_32_08_4.jpeg"
+    "https://bogamsterdam.nl/WhatsApp_Image_20260331_at_19_32_06.jpeg"
   ],
   "address": {
     "@type": "PostalAddress",
@@ -2000,7 +2008,7 @@
       "name": "Is er nu kantoorruimte beschikbaar in Diemen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Diemermere 1 (1112 TA Diemen), op de grens van Amsterdam en Diemen, is beschikbaar: 2.023 m² kantoorruimte, te huur vanaf 50 m² voor € 125,00 per m² per jaar excl. btw. Hoogwaardig afgewerkt, met vergaderzalen, een design thinking studio, bedrijfsrestaurant en breakout zones. Bekijk alle foto's of plan een bezichtiging."
+        "text": "Ja. Diemermere 1 (1112 TA Diemen), op de grens van Amsterdam en Diemen, is beschikbaar: 2.023 m² kantoorruimte, te huur vanaf 50 m² voor € 125,00 per m² per jaar excl. btw. Hoogwaardig afgewerkt, met vergaderruimtes, een bedrijfsrestaurant, bar, gym en een mooie stadstuin. Bekijk alle foto's of plan een bezichtiging."
       }
     },
     {
@@ -2075,7 +2083,7 @@
     </div>
     <div class="hero-visual reveal" data-delay="2">
       <div class="hero-card hero-card-main"></div>
-      <a href="kantoorruimte-diemermere-diemen.html" class="hero-tag" style="text-decoration:none;color:inherit">
+      <a href="/diemermere-1/" class="hero-tag" style="text-decoration:none;color:inherit">
         Uitgelicht
         <strong>Diemermere 1-10 — Diemen</strong>
       </a>
@@ -2234,16 +2242,16 @@
           Plan een bezichtiging
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
-        <p style="margin-top:1rem"><a href="kantoorruimte-diemermere-diemen.html" style="color:var(--purple);font-weight:600">Alles over kantoorruimte huren aan de Diemermere 1-10 →</a></p>
+        <p style="margin-top:1rem"><a href="/diemermere-1/" style="color:var(--purple);font-weight:600">Alles over kantoorruimte huren aan de Diemermere 1-10 →</a></p>
       </div>
       <div class="uitgelicht-images reveal" data-delay="2">
         <a href="alle-fotos.html" class="img img-1" aria-label="Bekijk alle foto's"></a>
         <a href="alle-fotos.html" class="img img-2" aria-label="Bekijk alle foto's"></a>
         <a href="alle-fotos.html" class="img img-3" aria-label="Bekijk alle foto's"></a>
-        <a href="alle-fotos.html" class="img img-4" aria-label="Bekijk alle foto's"></a>
-        <a href="alle-fotos.html" class="img img-5" aria-label="Bekijk alle foto's"></a>
-        <a href="alle-fotos.html" class="img img-6" aria-label="Bekijk alle foto's"></a>
-        <a href="alle-fotos.html" class="img img-7" aria-label="Bekijk alle foto's"></a>
+        <a href="alle-fotos.html" class="img img-4 impressie" aria-label="Bekijk alle foto's"></a>
+        <a href="alle-fotos.html" class="img img-5 impressie" aria-label="Bekijk alle foto's"></a>
+        <a href="alle-fotos.html" class="img img-6 impressie" aria-label="Bekijk alle foto's"></a>
+        <a href="alle-fotos.html" class="img img-7 impressie" aria-label="Bekijk alle foto's"></a>
       </div>
     </div>
 
@@ -2251,17 +2259,18 @@
     <div class="gallery-strip reveal">
       <div class="gallery-strip-head">
         <h3>Sfeer & ruimtes — een <em>kleine voorproef</em>.</h3>
+        <p class="impressie-note">✦ Impressie = AI-visualisatie van hoe de ruimte ingericht kan worden, geen foto van de huidige situatie.</p>
         <a href="alle-fotos.html" class="gallery-cta">
           Bekijk alle 22 foto's
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
       </div>
       <div class="gallery-strip-grid">
-        <a href="alle-fotos.html" class="gs-img" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_3.jpeg')" aria-label="Werkkamer"></a>
-        <a href="alle-fotos.html" class="gs-img" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_4.jpeg')" aria-label="Project room"></a>
-        <a href="alle-fotos.html" class="gs-img" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_10.jpeg')" aria-label="HR Interview"></a>
-        <a href="alle-fotos.html" class="gs-img" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_13.jpeg')" aria-label="Tech start-up"></a>
-        <a href="alle-fotos.html" class="gs-img" style="background-image:url('WhatsApp_Image_20260331_at_19_32_08_3.jpeg')" aria-label="Directiekanaal"></a>
+        <a href="alle-fotos.html" class="gs-img impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_3.jpeg')" aria-label="Werkkamer"></a>
+        <a href="alle-fotos.html" class="gs-img impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_4.jpeg')" aria-label="Project room"></a>
+        <a href="alle-fotos.html" class="gs-img impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_10.jpeg')" aria-label="HR Interview"></a>
+        <a href="alle-fotos.html" class="gs-img impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_07_13.jpeg')" aria-label="Tech start-up"></a>
+        <a href="alle-fotos.html" class="gs-img impressie" style="background-image:url('WhatsApp_Image_20260331_at_19_32_08_3.jpeg')" aria-label="Directiekanaal"></a>
         <a href="alle-fotos.html" class="gs-img gs-more" aria-label="Bekijk alle foto's">meer foto's</a>
       </div>
     </div>
@@ -2398,7 +2407,7 @@
       <details class="faq-item"><summary>Wat kost BOG Amsterdam mij als huurder?</summary><p>Niets. BOG Amsterdam werkt op basis van No Cure — No Pay: de verhuurder betaalt onze fee. Vinden we geen passende ruimte voor je, dan betaal je ook niets.</p></details>
       <details class="faq-item"><summary>In welke regio is BOG Amsterdam actief?</summary><p>BOG Amsterdam is bedrijfsmakelaar voor groot Amsterdam: Amsterdam (o.a. Zuid, Oost, Sloterdijk en Westpoort), Diemen, Amstelveen, Hoofddorp, Schiphol, Badhoevedorp, Weesp, Muiden, Duivendrecht, Landsmeer en Zwanenburg.</p></details>
       <details class="faq-item"><summary>Welk type bedrijfsvastgoed bemiddelt BOG Amsterdam?</summary><p>Kantoorruimte, winkelruimte, bedrijfsruimte en showrooms. We richten ons uitsluitend op werkplekken met sfeer, comfort en karakter — geen standaard blokkendozen.</p></details>
-      <details class="faq-item"><summary>Is er nu kantoorruimte beschikbaar in Diemen?</summary><p>Ja. Diemermere 1 (1112 TA Diemen), op de grens van Amsterdam en Diemen, is beschikbaar: 2.023 m² kantoorruimte, te huur vanaf 50 m² voor € 125,00 per m² per jaar excl. btw. Hoogwaardig afgewerkt, met vergaderzalen, een design thinking studio, bedrijfsrestaurant en breakout zones. <a href="alle-fotos.html">Bekijk alle foto's</a> of plan een bezichtiging.</p></details>
+      <details class="faq-item"><summary>Is er nu kantoorruimte beschikbaar in Diemen?</summary><p>Ja. Diemermere 1 (1112 TA Diemen), op de grens van Amsterdam en Diemen, is beschikbaar: 2.023 m² kantoorruimte, te huur vanaf 50 m² voor € 125,00 per m² per jaar excl. btw. Hoogwaardig afgewerkt, met vergaderruimtes, een bedrijfsrestaurant, bar, gym en een mooie stadstuin. <a href="alle-fotos.html">Bekijk alle foto's</a> of plan een bezichtiging.</p></details>
       <details class="faq-item"><summary>Hoe plan ik een bezichtiging of neem ik contact op?</summary><p>Stuur een WhatsApp naar 06 59 11 52 65, bel 020 560 26 02 of mail info@bogamsterdam.nl. Je krijgt meestal binnen één werkdag een persoonlijk antwoord.</p></details>
       <details class="faq-item"><summary>Wat maakt BOG Amsterdam anders dan andere bedrijfsmakelaars?</summary><p>Persoonlijke aandacht en een eigen bestand met ondernemers die we persoonlijk kennen. Daardoor zijn de beste objecten vaak al verhuurd voordat ze online verschijnen. Schrijf je in om als eerste te horen wanneer er iets passends vrijkomt.</p></details>
     </div>
@@ -2546,7 +2555,7 @@
       <a href="#uitgelicht">Uitgelicht</a>
       <a href="#team">Team</a>
       <a href="#faq">Veelgestelde vragen</a>
-      <a href="kantoorruimte-diemermere-diemen.html">Kantoorruimte Diemen</a>
+      <a href="/diemermere-1/">Kantoorruimte Diemen</a>
       <a href="english.html">English ↗</a>
       <a href="https://g.page/r/CVxhCb5N1kyVEBM/review" target="_blank" rel="noopener">Review schrijven ↗</a>
     </div>
