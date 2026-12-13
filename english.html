@@ -1356,6 +1356,14 @@
     .uitgelicht-features li { flex-direction: column; gap: 0; }
   }
 
+  .rr-stats { flex-wrap: wrap; }
+  /* ===== MENU OP MIDDELGROTE SCHERMEN ===== */
+  @media (min-width: 969px) and (max-width: 1280px) {
+    header.nav, header.nav.scrolled { padding-left: 1.5rem; padding-right: 1.5rem; }
+    nav.menu { gap: 1.05rem; }
+    nav.menu a { font-size: 0.8rem; }
+    nav.menu .wa-btn { padding-left: 0.9rem; padding-right: 0.9rem; }
+  }
   /* ===== MOBILE FIXES (SEO/UX-update) ===== */
   .rr-grid > *, .uitgelicht-content > *, .contact-grid > *, .intro-grid > *, .ncnp-grid > * { min-width: 0; }
   .menu-backdrop { display: none; }
@@ -1650,6 +1658,7 @@
     <a href="#voorzieningen">Facilities</a>
     <a href="#aanpak">Approach</a>
     <a href="#uitgelicht">Spotlight</a>
+    <a href="/diemermere-1/" hreflang="nl">Diemermere 1-10</a>
     <a href="#team">Team</a>
     <a href="#contact">Contact</a>
     <a href="index.html" class="lang-switch" title="Bekijk in het Nederlands">
